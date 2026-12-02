@@ -102,3 +102,5 @@ jobs:
       - name: Remove release signing files
         if: always()
         run: rm -f "$RUNNER_TEMP/ninebot-release-signing/release.jks" "$RUNNER_TEMP/ninebot-release-signing/password.txt"
+
+# ci trigger
